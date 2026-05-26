@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+**/.idea/
+
+app-backend/target/
+app-backend/.m2/
+
+app-frontend/node_modules/
+app-frontend/dist/
+app-frontend/tsconfig.tsbuildinfo
