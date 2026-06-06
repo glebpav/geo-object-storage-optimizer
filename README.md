@@ -66,6 +66,23 @@ com.diploma.storagepolicy
 - Maven 3.9+
 - Node.js 20+ recommended
 - npm
+- Docker and Docker Compose, optional
+
+## Docker Compose
+
+The repository includes a local Docker Compose setup in `docker/`.
+
+Start backend and frontend together:
+
+```bash
+cd docker
+docker compose up
+```
+
+Open `http://localhost:5173`.
+
+The default environment is stored in `docker/.env`. Use
+`docker/.env.example` as a template when you need another local configuration.
 
 ## Backend
 
